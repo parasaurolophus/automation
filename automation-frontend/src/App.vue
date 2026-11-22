@@ -16,6 +16,7 @@
             <HueBridges id="huebridges" name="home" />
             <PowerviewHubs id="powerviewhubs" name="home" />
             <AutomationsView id="automationsview" name="home" />
+            <RpiConfiguration name="home" />
         </div>
     </main>
     <div id="sidePanel">
@@ -63,6 +64,7 @@ import { computed, provide, ref } from 'vue'
 import { HueBridgeModel } from './HueBridgeModel.js'
 import { PowerviewHubModel } from './PowerviewHubModel.js'
 import { merge, sortByName } from './utilities.js'
+import RpiConfiguration from './components/RpiConfiguration.vue'
 
 const automations = ref({})
 const clientReadyState = ref({})
